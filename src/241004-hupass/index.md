@@ -2,8 +2,14 @@
 marp: true
 paginate: true
 theme: su8ru-white
-footer: 2024-10-04 | HUIT 夏休み明け LT 会
-image: https://slides.su8ru.dev/241004-hupass/index.jpg
+
+title: "北大生向け時間割アプリ『Hupass』のこれまでとこれから"
+author: "すばる / su8ru"
+talk:
+  slug: "241004-hupass"
+  date: "2024-10-04"
+  event: "HUIT 夏休み明け LT 会"
+  work: hupass
 ---
 
 # 北大生向け時間割アプリ『Hupass』の <br /> これまでとこれから

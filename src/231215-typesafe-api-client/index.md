@@ -2,8 +2,13 @@
 marp: true
 paginate: true
 theme: su8ru-white
-footer: 2023-12-15 | 合同 LT 会
-image: https://slides.su8ru.dev/231215-typesafe-api-client/index.jpg
+
+title: "REST API の型定義とドキュメンテーション"
+author: "すばる / su8ru"
+talk:
+  slug: "231215-typesafe-api-client"
+  date: "2023-12-15"
+  event: "合同 LT 会"
 ---
 
 # REST API の型定義とドキュメンテーション

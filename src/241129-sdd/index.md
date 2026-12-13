@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2024-11-29 | 北大合同勉強会 2025 冬
 
-title: REST API 型安全を目指して 〜スキーマ駆動開発を支える技術〜 | su8ru
-description: 2024-11-29 | 北大合同勉強会 2025 冬
-author: すばる / su8ru
-image: https://slides.su8ru.dev/241129-sdd/index.jpg
+title: "REST API 型安全を目指して 〜スキーマ駆動開発を支える技術〜"
+author: "すばる / su8ru"
+talk:
+  slug: "241129-sdd"
+  date: "2024-11-29"
+  event: "北大合同勉強会 2025 冬"
+  work: hupass
 ---
 
 # REST API 型安全を目指して<br />〜スキーマ駆動開発を支える技術〜

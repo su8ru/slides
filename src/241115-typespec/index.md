@@ -2,12 +2,13 @@
 marp: true
 paginate: true
 theme: su8ru-white
-footer: 2024-11-15 | HUIT JPHACKS 振り返り・LT 会
 
-title: OSS にデカめの貢献してみた | su8ru
-description: 2024-11-15 | HUIT JPHACKS 振り返り・LT 会
-author: すばる / su8ru
-image: https://slides.su8ru.dev/241115-typespec/index.jpg
+title: "OSS にデカめの貢献してみた"
+author: "すばる / su8ru"
+talk:
+  slug: "241115-typespec"
+  date: "2024-11-15"
+  event: "HUIT JPHACKS 振り返り・LT 会"
 ---
 
 # OSS にデカめの貢献してみた

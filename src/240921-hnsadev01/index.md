@@ -2,8 +2,13 @@
 marp: true
 paginate: true
 theme: su8ru-white
-footer: 2024-09-21 | 函館本線沿線勉強会 ~HNSAdev~ @札幌 1 号車 | #hnsadev
-image: https://slides.su8ru.dev/240921-hnsadev01/index.jpg
+
+title: "xremap のすゝめ"
+author: "すばる / su8ru"
+talk:
+  slug: "240921-hnsadev01"
+  date: "2024-09-21"
+  event: "函館本線沿線勉強会 ~HNSAdev~ @札幌 1 号車 | #hnsadev"
 ---
 
 # xremap のすゝめ

@@ -2,8 +2,14 @@
 marp: true
 paginate: true
 theme: su8ru-white
-footer: 2024-08-30 | SAPPORO ENGINEER BASE #03 | #seb_sapporo
-image: https://slides.su8ru.dev/240830-seb03/index.jpg
+
+title: "ノベルゲームとしての Web フロントエンド"
+author: "すばる / su8ru"
+talk:
+  slug: "240830-seb03"
+  date: "2024-08-30"
+  event: "SAPPORO ENGINEER BASE #03 | #seb_sapporo"
+  listed: false
 ---
 
 # ノベルゲームとしての Web フロントエンド
