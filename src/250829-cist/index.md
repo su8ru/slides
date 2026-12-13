@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-08-29 | LT会 in 公立千歳科学技術大学 #しすかん
 
-title: 二次創作合同誌の広報LPを作ったはなし
-description: 2025-08-29 | LT会 in 公立千歳科学技術大学 #しすかん
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250829-cist/index.jpg
+title: "二次創作合同誌の広報LPを作ったはなし"
+author: "すばる / su8ru"
+talk:
+  slug: "250829-cist"
+  date: "2025-08-29"
+  event: "LT会 in 公立千歳科学技術大学 #しすかん"
+  listed: false
 ---
 
 # 二次創作合同誌の広報 LP を作ったはなし

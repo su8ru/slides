@@ -10,6 +10,7 @@ talk:
   slug: "260603-workers"
   date: "2026-06-03"
   event: "Cloudflare Workers Tech Talks in Hokkaido #2 - #workers_tech"
+  work: hupass
 ---
 
 # {{ title }}

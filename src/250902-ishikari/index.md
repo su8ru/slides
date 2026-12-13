@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-09-02 | 札幌 IT 石狩鍋 #3 - #it_ishikari
 
-title: レガシーバックエンドを API スキーマ駆動開発で再構築する
-description: 2025-09-02 | 札幌 IT 石狩鍋 #3 - #it_ishikari
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250902-ishikari/index.jpg
+title: "レガシーバックエンドを API スキーマ駆動開発で再構築する"
+author: "すばる / su8ru"
+talk:
+  slug: "250902-ishikari"
+  date: "2025-09-02"
+  event: "札幌 IT 石狩鍋 #3 - #it_ishikari"
+  work: hupass
 ---
 
 # レガシーバックエンドを<br>API スキーマ駆動開発で再構築する

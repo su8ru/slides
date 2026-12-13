@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-03-30 | 限界 LT #6
 
-title: VIEWSTATE へのインデックスアクセスをやめたい | su8ru
-description: 2025-03-30 | 限界 LT #6
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250330-glt06/index.jpg
+title: "VIEWSTATE へのインデックスアクセスをやめたい"
+author: "すばる / su8ru"
+talk:
+  slug: "250330-glt06"
+  date: "2025-03-30"
+  event: "限界 LT #6"
+  work: hupass
 ---
 
 # VIEWSTATE へのインデックスアクセスをやめたい

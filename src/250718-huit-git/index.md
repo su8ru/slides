@@ -3,12 +3,13 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-07-18 | HUIT 通常活動
 
-title: Git をマスターして Cloudflare にデプロイしよう
-description: 2025-07-18 | HUIT 通常活動
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250718-huit-git/index.jpg
+title: "Git をマスターして Cloudflare にデプロイしよう"
+author: "すばる / su8ru"
+talk:
+  slug: "250718-huit-git"
+  date: "2025-07-18"
+  event: "HUIT 通常活動"
 ---
 
 # Git をマスターして Cloudflare にデプロイしよう

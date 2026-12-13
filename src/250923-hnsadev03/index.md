@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-09-23 | 函館本線沿線勉強会 @小樽 3 号車 - #HNSAdev
 
-title: Grafana でメトリクスを可視化すると楽しい
-description: 2025-09-23 | 函館本線沿線勉強会 @小樽 3 号車 - #HNSAdev
-author: すばる / su8ru
-image: https://s.su8.run/250923-hnsadev03/index.jpg
+title: "Grafana でメトリクスを可視化すると楽しい"
+author: "すばる / su8ru"
+talk:
+  slug: "250923-hnsadev03"
+  date: "2025-09-23"
+  event: "函館本線沿線勉強会 @小樽 3 号車 - #HNSAdev"
+  work: hupass
 ---
 
 # Grafana でメトリクスを可視化すると楽しい

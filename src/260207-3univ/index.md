@@ -3,12 +3,13 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2026-02-07 | 【学生向け】冬の３大学合同 LT 会 in 札幌
 
-title: NAS を Proxmox にした
-description: 2026-02-07 | 【学生向け】冬の３大学合同 LT 会 in 札幌
-author: すばる / su8ru
-image: https://s.su8.run/260207-3univ/index.jpg
+title: "NAS を Proxmox にした"
+author: "すばる / su8ru"
+talk:
+  slug: "260207-3univ"
+  date: "2026-02-07"
+  event: "【学生向け】冬の３大学合同 LT 会 in 札幌"
 ---
 
 # 自宅の NAS を Proxmox にした

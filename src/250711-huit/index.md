@@ -3,12 +3,14 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-07-11 | Marp でスライド作成入門
 
-title: Hupass の講義検索を Elasticsearch にしたい
-description: 2025-07-11 | Marp でスライド作成入門
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250711-huit/index.jpg
+title: "Hupass の講義検索を Elasticsearch にしたい"
+author: "すばる / su8ru"
+talk:
+  slug: "250711-huit"
+  date: "2025-07-11"
+  event: "Marp でスライド作成入門"
+  work: hupass
 ---
 
 # Hupass の講義検索を Elasticsearch にしたい

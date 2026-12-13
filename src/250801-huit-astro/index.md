@@ -3,12 +3,13 @@ marp: true
 paginate: true
 math: mathjax
 theme: su8ru
-footer: 2025-08-01 | HUIT 通常活動
 
-title: Astro でポートフォリオを作ろう
-description: 2025-08-01 | HUIT 通常活動
-author: すばる / su8ru
-image: https://slides.su8ru.dev/250801-huit-astro/index.jpg
+title: "Astro でポートフォリオを作ろう"
+author: "すばる / su8ru"
+talk:
+  slug: "250801-huit-astro"
+  date: "2025-08-01"
+  event: "HUIT 通常活動"
 ---
 
 # Astro でポートフォリオを作ろう
