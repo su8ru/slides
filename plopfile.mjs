@@ -1,3 +1,5 @@
+import { isValidDate, isValidSlug } from './lib/talk-metadata.mjs';
+
 export default function (plop) {
   plop.setHelper('raw', (options) => options.fn());
   plop.setHelper('json', (value) => JSON.stringify(value));
@@ -11,9 +13,7 @@ export default function (plop) {
         message: 'slug',
         filter: (value) => value.trim(),
         validate: (value) =>
-          /^\d{6}-[a-z0-9][a-z0-9-]*$/.test(value)
-            ? true
-            : 'Use a slug like 260603-workers.',
+          isValidSlug(value) ? true : 'Use a slug like 260603-workers.',
       },
       {
         type: 'input',
@@ -70,18 +70,4 @@ function dateFromSlug(slug) {
   const [, year, month, day] = match;
   const date = `20${year}-${month}-${day}`;
   return isValidDate(date) ? date : undefined;
-}
-
-function isValidDate(value) {
-  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
-  if (!match) return false;
-
-  const [, year, month, day] = match;
-  const date = new Date(`${value}T00:00:00.000Z`);
-
-  return (
-    date.getUTCFullYear() === Number(year) &&
-    date.getUTCMonth() + 1 === Number(month) &&
-    date.getUTCDate() === Number(day)
-  );
 }
