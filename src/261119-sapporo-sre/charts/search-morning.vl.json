@@ -1,0 +1,149 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": null,
+  "width": 900,
+  "height": 285,
+  "description": "10月1日9時から正午（日本時間）。本番 hupass-api の event=search、target=courses のログを10分ごとに集計。各棒は表示時刻からの10分間。",
+  "data": {
+    "values": [
+      {
+        "start": "9:00",
+        "count": 517
+      },
+      {
+        "start": "9:10",
+        "count": 435
+      },
+      {
+        "start": "9:20",
+        "count": 329
+      },
+      {
+        "start": "9:30",
+        "count": 404
+      },
+      {
+        "start": "9:40",
+        "count": 516
+      },
+      {
+        "start": "9:50",
+        "count": 507
+      },
+      {
+        "start": "10:00",
+        "count": 582
+      },
+      {
+        "start": "10:10",
+        "count": 418
+      },
+      {
+        "start": "10:20",
+        "count": 634
+      },
+      {
+        "start": "10:30",
+        "count": 955
+      },
+      {
+        "start": "10:40",
+        "count": 683
+      },
+      {
+        "start": "10:50",
+        "count": 573
+      },
+      {
+        "start": "11:00",
+        "count": 392
+      },
+      {
+        "start": "11:10",
+        "count": 472
+      },
+      {
+        "start": "11:20",
+        "count": 402
+      },
+      {
+        "start": "11:30",
+        "count": 349
+      },
+      {
+        "start": "11:40",
+        "count": 277
+      },
+      {
+        "start": "11:50",
+        "count": 176
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "start",
+      "type": "ordinal",
+      "sort": null,
+      "axis": {
+        "labelAngle": 0,
+        "values": [
+          "9:00",
+          "9:30",
+          "10:00",
+          "10:30",
+          "11:00",
+          "11:30"
+        ]
+      }
+    },
+    "y": {
+      "field": "count",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          1100
+        ],
+        "nice": false
+      },
+      "axis": {
+        "values": [
+          0,
+          250,
+          500,
+          750,
+          1000
+        ]
+      }
+    },
+    "color": {
+      "condition": {
+        "test": "datum.start === '10:30'",
+        "value": "#367596"
+      },
+      "value": "#a2b7c6"
+    }
+  },
+  "config": {
+    "font": "Hiragino Sans, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#374853",
+      "labelFontSize": 19,
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 9,
+      "gridColor": "#ced8df"
+    },
+    "legend": {
+      "labelFontSize": 18,
+      "labelColor": "#374853",
+      "title": null
+    }
+  },
+  "mark": "bar"
+}

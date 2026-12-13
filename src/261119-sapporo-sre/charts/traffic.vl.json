@@ -1,0 +1,239 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": null,
+  "description": "本番の Web Worker と API Worker の日別リクエスト数。見出しは10月1日分。各日とも日本時間9時から24時間。",
+  "data": {
+    "values": [
+      {
+        "date": "2026-10-01",
+        "api": 517299,
+        "web": 67700
+      },
+      {
+        "date": "2026-10-02",
+        "api": 250683,
+        "web": 23085
+      },
+      {
+        "date": "2026-10-03",
+        "api": 55380,
+        "web": 9735
+      },
+      {
+        "date": "2026-10-04",
+        "web": 22890,
+        "api": 124112
+      },
+      {
+        "date": "2026-10-05",
+        "web": 44812,
+        "api": 393032
+      },
+      {
+        "date": "2026-10-06",
+        "api": 337259,
+        "web": 76496
+      },
+      {
+        "date": "2026-10-07",
+        "web": 51608,
+        "api": 272715
+      },
+      {
+        "date": "2026-10-08",
+        "api": 113858,
+        "web": 21153
+      },
+      {
+        "date": "2026-10-09",
+        "api": 94032,
+        "web": 29951
+      },
+      {
+        "date": "2026-10-10",
+        "web": 10972,
+        "api": 30040
+      },
+      {
+        "date": "2026-10-11",
+        "web": 15889,
+        "api": 34361
+      },
+      {
+        "date": "2026-10-12",
+        "api": 57803,
+        "web": 16388
+      },
+      {
+        "date": "2026-10-13",
+        "web": 21072,
+        "api": 101909
+      },
+      {
+        "date": "2026-10-14",
+        "api": 92703,
+        "web": 17110
+      },
+      {
+        "date": "2026-10-15",
+        "api": 79969,
+        "web": 16344
+      },
+      {
+        "date": "2026-10-16",
+        "web": 9492,
+        "api": 50920
+      },
+      {
+        "date": "2026-10-17",
+        "api": 28869,
+        "web": 12774
+      }
+    ]
+  },
+  "spacing": 38,
+  "hconcat": [
+    {
+      "width": 430,
+      "height": 235,
+      "title": {
+        "text": "Web Worker　6.8万 req/day",
+        "anchor": "start",
+        "fontSize": 29,
+        "color": "#374853",
+        "offset": 15
+      },
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "ordinal",
+          "axis": {
+            "labelAngle": 0,
+            "values": [
+              "2026-10-01",
+              "2026-10-05",
+              "2026-10-09",
+              "2026-10-13",
+              "2026-10-17"
+            ],
+            "labelExpr": "'10/' + toNumber(slice(datum.label, 8))"
+          }
+        },
+        "y": {
+          "field": "web",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              80000
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              0,
+              20000,
+              40000,
+              60000,
+              80000
+            ],
+            "labelExpr": "datum.value === 0 ? '0' : (datum.value / 10000) + '万'"
+          }
+        },
+        "color": {
+          "condition": {
+            "test": "datum.date === '2026-10-01'",
+            "value": "#367596"
+          },
+          "value": "#a2b7c6"
+        }
+      }
+    },
+    {
+      "width": 430,
+      "height": 235,
+      "title": {
+        "text": "API Worker　51.7万 req/day",
+        "anchor": "start",
+        "fontSize": 29,
+        "color": "#374853",
+        "offset": 15
+      },
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "ordinal",
+          "axis": {
+            "labelAngle": 0,
+            "values": [
+              "2026-10-01",
+              "2026-10-05",
+              "2026-10-09",
+              "2026-10-13",
+              "2026-10-17"
+            ],
+            "labelExpr": "'10/' + toNumber(slice(datum.label, 8))"
+          }
+        },
+        "y": {
+          "field": "api",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              600000
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              0,
+              200000,
+              400000,
+              600000
+            ],
+            "labelExpr": "datum.value === 0 ? '0' : (datum.value / 10000) + '万'"
+          }
+        },
+        "color": {
+          "condition": {
+            "test": "datum.date === '2026-10-01'",
+            "value": "#367596"
+          },
+          "value": "#a2b7c6"
+        }
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "y": "independent"
+    }
+  },
+  "config": {
+    "font": "Hiragino Sans, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#374853",
+      "labelFontSize": 19,
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 9,
+      "gridColor": "#ced8df"
+    },
+    "legend": {
+      "labelFontSize": 18,
+      "labelColor": "#374853",
+      "title": null
+    }
+  }
+}

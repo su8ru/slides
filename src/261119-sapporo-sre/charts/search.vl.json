@@ -1,0 +1,146 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "background": null,
+  "width": 780,
+  "height": 242,
+  "description": "ローカル PostgreSQL 上で検索結果の先頭24件の ID と総件数を取得した時間。各20回の中央値（ms）。",
+  "data": {
+    "values": [
+      {
+        "query": "量子力学",
+        "method": "検索用 INDEX なしの LIKE",
+        "ms": 16.19
+      },
+      {
+        "query": "量子力学",
+        "method": "pg_bigm ＋ 採用 SQL",
+        "ms": 1.75
+      },
+      {
+        "query": "物理 基礎",
+        "method": "検索用 INDEX なしの LIKE",
+        "ms": 21.63
+      },
+      {
+        "query": "物理 基礎",
+        "method": "pg_bigm ＋ 採用 SQL",
+        "ms": 17.05
+      },
+      {
+        "query": "学",
+        "method": "検索用 INDEX なしの LIKE",
+        "ms": 19.24
+      },
+      {
+        "query": "学",
+        "method": "pg_bigm ＋ 採用 SQL",
+        "ms": 18.94
+      }
+    ]
+  },
+  "encoding": {
+    "x": {
+      "field": "ms",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          0,
+          25
+        ]
+      },
+      "axis": {
+        "values": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ]
+      }
+    },
+    "y": {
+      "field": "query",
+      "type": "nominal",
+      "sort": [
+        "量子力学",
+        "物理 基礎",
+        "学"
+      ]
+    },
+    "yOffset": {
+      "field": "method",
+      "type": "nominal",
+      "sort": [
+        "検索用 INDEX なしの LIKE",
+        "pg_bigm ＋ 採用 SQL"
+      ]
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "size": 17
+      },
+      "encoding": {
+        "color": {
+          "field": "method",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "検索用 INDEX なしの LIKE",
+              "pg_bigm ＋ 採用 SQL"
+            ],
+            "range": [
+              "#a6b3be",
+              "#527d9c"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "square"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 17,
+        "color": "#374853"
+      },
+      "encoding": {
+        "text": {
+          "field": "ms",
+          "type": "quantitative",
+          "format": ".2f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Hiragino Sans, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#374853",
+      "labelFontSize": 19,
+      "title": null,
+      "domain": false,
+      "ticks": false,
+      "labelPadding": 9,
+      "gridColor": "#ced8df"
+    },
+    "legend": {
+      "labelFontSize": 18,
+      "labelColor": "#374853",
+      "title": null,
+      "labelLimit": 320
+    }
+  }
+}
